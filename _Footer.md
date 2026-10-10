@@ -1,0 +1,1 @@
+ClipCatch — [MIT License](https://github.com/myuto2490/ClipCatch/blob/main/LICENSE) · [Issues](https://github.com/myuto2490/ClipCatch/issues) · [Releases](https://github.com/myuto2490/ClipCatch/releases)
