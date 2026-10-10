@@ -13,6 +13,9 @@
    - Windows: **More info › Run anyway**
 3. Copy a video URL, switch to ClipCatch (the URL is pasted automatically), pick a format, and click **Download**
 
+The interface follows your system language (Japanese or English); you can also pick one in
+**Settings › Language** (takes effect after a restart).
+
 ClipCatch downloads yt-dlp, ffmpeg and Deno from their official releases on first launch and keeps them in
 `~/Library/Application Support/ClipCatch/bin/` (macOS) or `%LOCALAPPDATA%\ClipCatch\bin\` (Windows).
 
