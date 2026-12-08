@@ -60,7 +60,7 @@ pytest && ruff check .       # test and lint
 python packaging/build.py --self-test   # build a .dmg / installer for this OS
 ```
 
-Releases are built by GitHub Actions when a `vX.Y.Z` tag is pushed and published as drafts for review.
+Releases are built and published by GitHub Actions when a `vX.Y.Z` tag is pushed.
 See the Japanese pages [[アーキテクチャ]], [[ビルドとリリース]] and [[ブランチ運用]] for details.
 
 ClipCatch is released under the [MIT License](https://github.com/myuto2490/ClipCatch/blob/main/LICENSE).
