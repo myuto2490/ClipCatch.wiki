@@ -13,6 +13,17 @@
    - Windows: **More info › Run anyway**
 3. Copy a video URL, switch to ClipCatch (the URL is pasted automatically), pick a format, and click **Download**
 
+### Downloading several videos (queue)
+
+Since 0.2.0, ClipCatch downloads URLs one after another from a queue shown below the URL field.
+
+- Paste several URLs at once (separated by line breaks or spaces), or drop several links, to add them all to the queue
+- While a download is running, enter another URL and click **Add to Queue** (or press Enter); it starts when the current one finishes
+- Each item is saved with the format, resolution and folder selected when it was added
+- Remove waiting items, retry failed ones, or clear finished ones from the list
+- A failed item doesn't stop the queue; a summary such as "1 of 3 failed" is shown at the end
+- **Cancel** stops the current item and pauses the queue; click **Download** again to resume
+
 The interface follows your system language (Japanese or English); you can also pick one in
 **Settings › Language** (takes effect after a restart).
 
